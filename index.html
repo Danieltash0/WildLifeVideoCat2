@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Save Our Wildlife</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container" role="main">
+        <h1>🌿 Save Our Wildlife</h1>
+
+        <div class="upload-section">
+            <label for="videoUpload" class="upload-label">
+                Upload Video
+            </label>
+            <input type="file" id="videoUpload" accept="video/*" />
+            <span class="upload-filename" id="fileName">No file chosen</span>
+        </div>
+
+        <!-- Video wrapper (used to hide/show) -->
+        <div class="video-wrapper" id="videoWrapper">
+            <video 
+                id="wildlifeVideo"
+                src="wildlife.mp4" 
+                controls 
+                preload="metadata"
+                aria-label="Promotional video about wildlife conservation"
+            >
+                <p>Your browser does not support the video tag. 
+                    <a href="wildlife.mp4" download>Download the video</a> instead.
+                </p>
+            </video>
+        </div>
+
+        <p class="description">
+            Discover how we protect endangered species and restore natural habitats. 
+            Every view supports our mission — together we can make a difference.
+        </p>
+
+        <div class="actions">
+            <button class="btn" id="toggleBtn" aria-label="Toggle video visibility or play if paused">
+                Hide &amp; Play
+            </button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
